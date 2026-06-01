@@ -17,6 +17,7 @@ test("@Web End to End Playwright Test - POM with Data driven", async ({
   const rows = page.locator("tbody tr");
 
   //Adding a comment for running YAML file on PUSH
+  //Add changes for PULL
   //PageObjectManager page - object
   const pageObjectManager = new PageObjectManager(page);
   const loginPage = pageObjectManager.getLoginPage();
